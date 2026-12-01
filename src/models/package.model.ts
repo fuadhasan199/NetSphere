@@ -1,4 +1,4 @@
-import { InferSchemaType, Model, models, Schema } from "mongoose";
+import { InferSchemaType, model, Model, models, Schema } from "mongoose";
 
 
 
@@ -20,4 +20,4 @@ const packageSchema = new Schema(
 ) 
 export type IPackage=InferSchemaType<typeof packageSchema>
 
-export const  Package =models.package || new Model("Package", packageSchema);
+export const  Package =models.Package ||model("Package", packageSchema);
