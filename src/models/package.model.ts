@@ -20,4 +20,4 @@ const packageSchema = new Schema(
 ) 
 export type IPackage=InferSchemaType<typeof packageSchema>
 
-export const  Package =models.Package ||model("Package", packageSchema);
+export const  Package =models.Package ||model("Package", packageSchema)
